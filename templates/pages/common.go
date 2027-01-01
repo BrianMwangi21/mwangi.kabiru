@@ -47,9 +47,9 @@ var VENTURES = []Venture{
 		},
 	},
 	{
-		Name:        "Next Role",
+		Name:        "CVConnect",
 		Status:      "private beta",
-		Link:        "https://next-role-for-me.vercel.app",
+		Link:        "https://cvconnect.dev",
 		Description: "Reads your CV, watches the careers pages you care about, and tells you which openings actually fit — and why.",
 	},
 	{
